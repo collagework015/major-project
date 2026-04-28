@@ -1,0 +1,156 @@
+{
+  "SeeDocsAt": "https://microsoft.github.io/AirSim/settings/",
+  "SettingsVersion": 1.2,
+
+  "SimMode": "Multirotor",
+  "ClockSpeed": 1.0,
+  "ViewMode": "SpringArmChase",
+
+  "PhysicsEngineName": "FastPhysicsEngine",
+
+  "Vehicles": {
+
+    "D0": {
+      "VehicleType": "SimpleFlight",
+      "RotorVisualization": false,
+      "X":  12.5, "Y":  12.5, "Z": -0.5,
+      "Yaw": 0.0,
+      "Cameras": {
+        "scene": {
+          "CaptureSettings": [
+            { "ImageType": 0, "Width": 640, "Height": 480, "FOV_Degrees": 60 }
+          ],
+          "X": 0.0, "Y": 0.0, "Z": -0.1,
+          "Pitch": -15.0, "Roll": 0.0, "Yaw": 0.0
+        },
+        "infrared": {
+          "CaptureSettings": [
+            { "ImageType": 5, "Width": 160, "Height": 120, "FOV_Degrees": 90 }
+          ],
+          "X": 0.0, "Y": 0.0, "Z": -0.1,
+          "Pitch": -15.0, "Roll": 0.0, "Yaw": 0.0
+        }
+      }
+    },
+
+    "D1": {
+      "VehicleType": "SimpleFlight",
+      "RotorVisualization": false,
+
+      "X":  37.5, "Y":  12.5, "Z": -0.5,
+      "Yaw": 0.0,
+      "Cameras": {
+        "scene": {
+          "CaptureSettings": [
+            { "ImageType": 0, "Width": 320, "Height": 240, "FOV_Degrees": 90 }
+          ],
+          "X": 0.0, "Y": 0.0, "Z": -0.1,
+          "Pitch": -15.0, "Roll": 0.0, "Yaw": 0.0
+        },
+        "infrared": {
+          "CaptureSettings": [
+            { "ImageType": 5, "Width": 160, "Height": 120, "FOV_Degrees": 90 }
+          ],
+          "X": 0.0, "Y": 0.0, "Z": -0.1,
+          "Pitch": -15.0, "Roll": 0.0, "Yaw": 0.0
+        }
+      }
+    },
+
+    "D2": {
+      "VehicleType": "SimpleFlight",
+      "RotorVisualization": false,
+
+      "X":  62.5, "Y":  12.5, "Z": -0.5,
+      "Yaw": 0.0,
+      "Cameras": {
+        "scene": {
+          "CaptureSettings": [
+            { "ImageType": 0, "Width": 320, "Height": 240, "FOV_Degrees": 90 }
+          ],
+          "X": 0.0, "Y": 0.0, "Z": -0.1,
+          "Pitch": -15.0, "Roll": 0.0, "Yaw": 0.0
+        },
+        "infrared": {
+          "CaptureSettings": [
+            { "ImageType": 5, "Width": 160, "Height": 120, "FOV_Degrees": 90 }
+          ],
+          "X": 0.0, "Y": 0.0, "Z": -0.1,
+          "Pitch": -15.0, "Roll": 0.0, "Yaw": 0.0
+        }
+      }
+    },
+
+    "D3": {
+      "VehicleType": "SimpleFlight",
+      "RotorVisualization": false,
+
+      "X":  12.5, "Y":  37.5, "Z": -0.5,
+      "Yaw": 0.0,
+      "Cameras": {
+        "scene": {
+          "CaptureSettings": [
+            { "ImageType": 0, "Width": 320, "Height": 240, "FOV_Degrees": 90 }
+          ],
+          "X": 0.0, "Y": 0.0, "Z": -0.1,
+          "Pitch": -15.0, "Roll": 0.0, "Yaw": 0.0
+        },
+        "infrared": {
+          "CaptureSettings": [
+            { "ImageType": 5, "Width": 160, "Height": 120, "FOV_Degrees": 90 }
+          ],
+          "X": 0.0, "Y": 0.0, "Z": -0.1,
+          "Pitch": -15.0, "Roll": 0.0, "Yaw": 0.0
+        }
+      }
+    },
+
+    "D4": {
+      "VehicleType": "SimpleFlight",
+      "RotorVisualization": false,
+
+      "X":  37.5, "Y":  37.5, "Z": -0.5,
+      "Yaw": 0.0,
+      "Cameras": {
+        "scene": {
+          "CaptureSettings": [
+            { "ImageType": 0, "Width": 320, "Height": 240, "FOV_Degrees": 90 }
+          ],
+          "X": 0.0, "Y": 0.0, "Z": -0.1,
+          "Pitch": -15.0, "Roll": 0.0, "Yaw": 0.0
+        },
+        "infrared": {
+          "CaptureSettings": [
+            { "ImageType": 5, "Width": 160, "Height": 120, "FOV_Degrees": 90 }
+          ],
+          "X": 0.0, "Y": 0.0, "Z": -0.1,
+          "Pitch": -15.0, "Roll": 0.0, "Yaw": 0.0
+        }
+      }
+    }
+
+  },
+
+  "SubWindows": [
+    { "WindowID": 0, "VehicleName": "D0", "CameraName": "scene",    "ImageType": 0 },
+    { "WindowID": 1, "VehicleName": "D1", "CameraName": "scene",    "ImageType": 0 },
+    { "WindowID": 2, "VehicleName": "D0", "CameraName": "infrared", "ImageType": 5 }
+  ],
+
+  "Recording": {
+    "RecordOnMove": false,
+    "RecordInterval": 0.1,
+    "Cameras": [
+      { "VehicleName": "D0", "CameraName": "scene", "ImageType": 0, "PixelsAsFloat": false, "Compress": true }
+    ]
+  },
+
+  "CameraDefaults": {
+    "CaptureSettings": [
+      { "ImageType": 0, "Width": 320, "Height": 240, "FOV_Degrees": 90,
+        "AutoExposureSpeed": 100, "AutoExposureBias": 0,
+        "AutoExposureMaxBrightness": 0.64, "AutoExposureMinBrightness": 0.03,
+        "MotionBlurAmount": 0 }
+    ]
+  }
+}
